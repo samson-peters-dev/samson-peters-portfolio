@@ -1,0 +1,184 @@
+
+/* =================================
+   SAMSON PETERS
+   GLOBAL DESIGN SYSTEM
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+
+  color: #14243A;
+  background: #F1F5F9;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --primary-color: #14243A;
+  --accent-color: #2563EB;
+  --highlight-color: #14B8A6;
+  --background-color: #F1F5F9;
+  --white-color: #FFFFFF;
+  --text-color: #14243A;
+  --muted-color: #64748B;
+
+  --heading-font: 'Manrope', sans-serif;
+  --body-font: 'Inter', sans-serif;
+
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--body-font);
+  background: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--heading-font);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+section {
+  scroll-margin-top: 85px;
+}
+
+/* GLOBAL BUTTONS */
+
+.btn-primary-custom {
+  background: var(--accent-color);
+  color: var(--white-color);
+  border: 1px solid var(--accent-color);
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn-primary-custom:hover {
+  background: #1D4ED8;
+  border-color: #1D4ED8;
+  transform: translateY(-2px);
+  color: var(--white-color);
+}
+
+.btn-outline-custom {
+  background: transparent;
+  color: var(--white-color);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn-outline-custom:hover {
+  background: var(--white-color);
+  color: var(--primary-color);
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  color: var(--muted-color);
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* RESPONSIVE UTILITIES */
+
+@media (max-width: 768px) {
+  .section-heading {
+    font-size: 2rem;
+  }
+
+  .btn-primary-custom,
+  .btn-outline-custom {
+    padding: 11px 20px;
+  }
+}
+
+
+
+/* GLOBAL VISUAL IMPROVEMENTS */
+
+::selection {
+  background: #2563EB;
+  color: #FFFFFF;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+section {
+  position: relative;
+}
+
+img {
+  height: auto;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #14B8A6;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
