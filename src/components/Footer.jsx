@@ -5,6 +5,7 @@ import {
   FiLinkedin,
   FiArrowUp
 } from 'react-icons/fi';
+
 import { SiFiverr } from 'react-icons/si';
 
 function Footer() {
@@ -14,9 +15,14 @@ function Footer() {
     <footer className="footer-section">
       <div className="container">
         <div className="footer-main">
+
           <div className="footer-brand">
             <a href="#home" className="footer-logo">
-              <FiCode />
+              <FiCode
+                aria-hidden="true"
+                role="presentation"
+                focusable="false"
+              />
               SAMSON <span>PETERS</span>
             </a>
 
@@ -38,45 +44,59 @@ function Footer() {
           </div>
 
           <div className="footer-social">
-            <h4>Connect With Me</h4>   
-             <div className="footer-social-links">
-                <a
-                    href="https://github.com/samson-peters-dev"
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label="GitHub"
-                >
-                    <FiGithub />
-                </a>
+            <h4>Connect With Me</h4>
 
-                <a
-                    href="https://www.linkedin.com/in/samsonpeters85/"
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label="LinkedIn"
-                >
-                    <FiLinkedin />
-                </a>
+            <div className="footer-social-links">
+              <a
+                href="https://github.com/samson-peters-dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub profile"
+              >
+                <FiGithub
+                  aria-hidden="true"
+                  role="presentation"
+                  focusable="false"
+                />
+              </a>
 
-                <a
-                    href="https://www.fiverr.com/samsonpeters787"
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label="Fiverr"
-                >
-                    <SiFiverr />
-                </a>
+              <a
+                href="https://www.linkedin.com/in/samsonpeters85/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn profile"
+              >
+                <FiLinkedin
+                  aria-hidden="true"
+                  role="presentation"
+                  focusable="false"
+                />
+              </a>
 
-                <a
-                    href="https://www.upwork.com/freelancers/~013050140fa4436e8c?mp_source=share"
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label="Upwork"
-                >
-                    Up
-                </a>
-             </div>
+              <a
+                href="https://www.fiverr.com/samsonpeters787"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Fiverr profile"
+              >
+                <SiFiverr
+                  aria-hidden="true"
+                  role="presentation"
+                  focusable="false"
+                />
+              </a>
+
+              <a
+                href="https://www.upwork.com/freelancers/~013050140fa4436e8c?mp_source=share"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Upwork profile"
+              >
+                Up
+              </a>
             </div>
+          </div>
+
         </div>
 
         <div className="footer-bottom">
@@ -85,9 +105,15 @@ function Footer() {
           </p>
 
           <a href="#home" className="back-to-top">
-            Back to Top <FiArrowUp />
+            Back to Top
+            <FiArrowUp
+              aria-hidden="true"
+              role="presentation"
+              focusable="false"
+            />
           </a>
         </div>
+
       </div>
     </footer>
   );

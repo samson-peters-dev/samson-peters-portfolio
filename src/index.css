@@ -21,7 +21,8 @@
   --background-color: #F1F5F9;
   --white-color: #FFFFFF;
   --text-color: #14243A;
-  --muted-color: #64748B;
+  --muted-color: #475569;
+  --highlight-dark-color: #0F766E;
 
   --heading-font: 'Manrope', sans-serif;
   --body-font: 'Inter', sans-serif;
@@ -165,11 +166,11 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible {
-  outline: 3px solid #14B8A6;
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible {
+  outline: 3px solid #2563EB;
   outline-offset: 3px;
 }
 

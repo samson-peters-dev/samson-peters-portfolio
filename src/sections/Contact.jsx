@@ -9,6 +9,7 @@ import {
   FiGithub,
   FiLinkedin
 } from 'react-icons/fi';
+
 import { SiFiverr } from 'react-icons/si';
 
 function Contact() {
@@ -94,15 +95,19 @@ function Contact() {
               </p>
 
               <div className="contact-detail">
-                <FiMail />
+                <FiMail aria-hidden="true" />
                 <div>
                   <strong>Email</strong>
-                  <span><a href="mailto:samson.peters85@gmail.com">samson.peters85@gmail.com</a></span>
+                  <span>
+                    <a href="mailto:samson.peters85@gmail.com">
+                      samson.peters85@gmail.com
+                    </a>
+                  </span>
                 </div>
               </div>
 
               <div className="contact-detail">
-                <FiMapPin />
+                <FiMapPin aria-hidden="true" />
                 <div>
                   <strong>Location</strong>
                   <span>Nigeria</span>
@@ -110,7 +115,7 @@ function Contact() {
               </div>
 
               <div className="contact-detail">
-                <FiGlobe />
+                <FiGlobe aria-hidden="true" />
                 <div>
                   <strong>Availability</strong>
                   <span>Open to Freelance Opportunities</span>
@@ -121,35 +126,47 @@ function Contact() {
                 <a
                   href="https://github.com/samson-peters-dev"
                   target="_blank"
-                  rel="noreferrer"
-                  aria-label="GitHub"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub profile"
                 >
-                  <FiGithub />
+                  <FiGithub
+                    aria-hidden="true"
+                    role="presentation"
+                    focusable="false"
+                  />
                 </a>
 
                 <a
                   href="https://www.linkedin.com/in/samsonpeters85/"
                   target="_blank"
-                  rel="noreferrer"
-                  aria-label="LinkedIn"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn profile"
                 >
-                  <FiLinkedin />
+                  <FiLinkedin
+                    aria-hidden="true"
+                    role="presentation"
+                    focusable="false"
+                  />
                 </a>
 
                 <a
-                  href="https://www.fiverr.com/users/samsonpeters787/"
+                  href="https://www.fiverr.com/samsonpeters787"
                   target="_blank"
-                  rel="noreferrer"
-                  aria-label="Fiverr"
+                  rel="noopener noreferrer"
+                  aria-label="Fiverr profile"
                 >
-                  <SiFiverr />
+                  <SiFiverr
+                    aria-hidden="true"
+                    role="presentation"
+                    focusable="false"
+                  />
                 </a>
 
                 <a
                   href="https://www.upwork.com/freelancers/~013050140fa4436e8c?mp_source=share/"
                   target="_blank"
-                  rel="noreferrer"
-                  aria-label="Upworkr"
+                  rel="noopener noreferrer"
+                  aria-label="Upwork profile"
                 >
                   Up
                 </a>
@@ -227,17 +244,17 @@ function Contact() {
                       ? 'Sending...'
                       : 'Send Message'}
 
-                    <FiSend />
+                    <FiSend aria-hidden="true" />
                   </button>
 
                   {status === 'success' && (
-                    <p className="form-success">
+                    <p className="form-success" role="status">
                       Your message has been submitted successfully!
                     </p>
                   )}
 
                   {status === 'error' && (
-                    <p className="form-error">
+                    <p className="form-error" role="alert">
                       Message could not be sent. Please try again.
                     </p>
                   )}

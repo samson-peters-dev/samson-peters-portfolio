@@ -27,6 +27,10 @@
   color: var(--highlight-color);
 }
 
+.hero-section .text-highlight {
+  color: var(--highlight-dark-color);
+}
+
 .bg-navy {
   background-color: var(--primary-color);
 }
@@ -1076,16 +1080,15 @@
   opacity: 1;
 }
 
-
 /* DOWNLOAD CV BUTTON */
 
 .btn-download-custom {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: var(--highlight-color);
+  background: var(--highlight-dark-color);
   color: #FFFFFF;
-  border: 1px solid var(--highlight-color);
+  border: 1px solid var(--highlight-dark-color);
   padding: 12px 22px;
   border-radius: 8px;
   font-weight: 600;
@@ -1093,8 +1096,8 @@
 }
 
 .btn-download-custom:hover {
-  background: #0F766E;
-  border-color: #0F766E;
+  background: #115E59;
+  border-color: #115E59;
   color: #FFFFFF;
   transform: translateY(-2px);
 }
